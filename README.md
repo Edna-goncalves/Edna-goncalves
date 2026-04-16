@@ -27,5 +27,5 @@ Tenho interesse em análise de dados, programação e desenvolvimento de soluç�
 
 ## Contato
 
-LinkedIn: https://linkedin.com  
+LinkedIn: www.linkedin.com/in/edna-costagonçalves
 GitHub: https://github.com/Edna-goncalves
