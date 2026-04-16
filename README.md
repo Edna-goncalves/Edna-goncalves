@@ -1,16 +1,31 @@
-## Hi there 👋
+# Olá! Eu sou Edna Gonçalves 👋
 
-<!--
-**Edna-goncalves/Edna-goncalves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Ciência de Dados  
+💻 Em transição de carreira para tecnologia  
+📊 Interesse em Análise de Dados, Python e SQL  
 
-Here are some ideas to get you started:
+## Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- SQL
+- Java
+- Git / GitHub
+- HTML
+
+## Projetos
+
+📊 Análise de Dados com Python  
+💰 Sistema de Gestão Financeira  
+🪙 Cofrinho em Java com Programação Orientada a Objetos  
+🌐 Desenvolvimento de site com HTML  
+
+## Sobre mim
+
+Profissional com mais de 20 anos de experiência na área educacional, atualmente em transição para tecnologia.  
+
+Tenho interesse em análise de dados, programação e desenvolvimento de soluções baseadas em dados.
+
+## Contato
+
+LinkedIn: https://linkedin.com  
+GitHub: https://github.com/Edna-goncalves
